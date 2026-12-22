@@ -13,7 +13,7 @@ Après une première ouverture en ligne, elle fonctionne sans connexion.
 
 ## Données
 
-Fêtes, invités et photos restent dans le navigateur de l'appareil. Rien n'est envoyé à un serveur de l'application, et aucun outil de mesure d'audience n'est installé. L'hébergeur, GitHub, reçoit comme tout site les informations de connexion. Effacer les données du navigateur efface les fêtes.
+Fêtes, invités et photos restent dans le navigateur de l'appareil. Rien n'est envoyé à un serveur de l'application, et aucun outil de mesure d'audience n'est installé. L'hébergeur, GitHub, reçoit comme tout site les informations de connexion. Effacer les données du navigateur efface les fêtes. La page « Sauvegarder mes fêtes » en garde une copie dans un fichier, sans les photos, et la reprend sur un autre appareil.
 
 ## Mettre en ligne avec GitHub Pages
 
