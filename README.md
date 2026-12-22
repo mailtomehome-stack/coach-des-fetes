@@ -1,0 +1,33 @@
+# Coach des fêtes
+
+Une application gratuite, sans compte, pour organiser une fête pas à pas : enfants, ados, adultes, seniors et grands évènements.
+
+## Installer
+
+Ouvre l'adresse de l'application sur ton téléphone.
+
+- **iPhone ou iPad** : bouton Partager, puis « Sur l'écran d'accueil ».
+- **Android** : menu du navigateur, puis « Installer l'application » ou « Ajouter à l'écran d'accueil ».
+
+Après une première ouverture en ligne, elle fonctionne sans connexion.
+
+## Données
+
+Fêtes, invités et photos restent dans le navigateur de l'appareil. Rien n'est envoyé à un serveur de l'application, et aucun outil de mesure d'audience n'est installé. L'hébergeur, GitHub, reçoit comme tout site les informations de connexion. Effacer les données du navigateur efface les fêtes.
+
+## Mettre en ligne avec GitHub Pages
+
+Dans le dépôt : Settings, Pages, « Deploy from a branch », branche `main`, dossier `/ (root)`.
+
+## Limites connues
+
+- Recettes et proportions : pas essayées en cuisine.
+- Fiches de traditions, de sécurité et de confort : pas encore relues par des personnes concernées ni par des professionnels.
+- Les sources et leurs dates figurent dans la page « Sources et limites ».
+
+## Contenu
+
+- `index.html` : toute l'application.
+- `manifest.webmanifest`, `icones/` : installation sur l'écran d'accueil.
+- `sw.js` : fonctionnement hors connexion.
+- `polices/` : Figtree, Gabarito, Bricolage Grotesque, Fraunces et Young Serif, sous licence SIL Open Font License 1.1.
