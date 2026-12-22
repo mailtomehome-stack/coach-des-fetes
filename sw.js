@@ -1,6 +1,6 @@
 // Coach des fêtes : fonctionnement hors connexion. Changer VERSION à chaque mise à jour.
 const PREFIXE = 'coach-des-fetes-';
-const VERSION = PREFIXE + '3b2aab482b';
+const VERSION = PREFIXE + 'c669d67025';
 const FICHIERS = [
  "./",
  "index.html",
@@ -8,16 +8,11 @@ const FICHIERS = [
  "icones/icone-192.png",
  "icones/icone-512.png",
  "polices/figtree-latin-400-normal.woff2",
+ "polices/figtree-latin-500-normal.woff2",
  "polices/figtree-latin-600-normal.woff2",
  "polices/figtree-latin-700-normal.woff2",
- "polices/gabarito-latin-600-normal.woff2",
- "polices/gabarito-latin-700-normal.woff2",
- "polices/gabarito-latin-800-normal.woff2",
- "polices/bricolage-grotesque-latin-700-normal.woff2",
- "polices/bricolage-grotesque-latin-800-normal.woff2",
- "polices/fraunces-latin-600-normal.woff2",
- "polices/fraunces-latin-700-normal.woff2",
- "polices/young-serif-latin-400-normal.woff2"
+ "polices/sora-latin-600-normal.woff2",
+ "polices/sora-latin-700-normal.woff2"
 ];
 
 self.addEventListener('install', e => {
