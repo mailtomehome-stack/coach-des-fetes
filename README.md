@@ -30,4 +30,5 @@ Dans le dépôt : Settings, Pages, « Deploy from a branch », branche `main`, d
 - `index.html` : toute l'application.
 - `manifest.webmanifest`, `icones/` : installation sur l'écran d'accueil.
 - `sw.js` : fonctionnement hors connexion.
-- `polices/` : Figtree, Gabarito, Bricolage Grotesque, Fraunces et Young Serif, sous licence SIL Open Font License 1.1.
+- `version.json` : version en ligne, comparée à celle de l'appareil pour proposer la mise à jour.
+- `polices/` : Hanken Grotesk et Bodoni Moda, sous licence SIL Open Font License 1.1.

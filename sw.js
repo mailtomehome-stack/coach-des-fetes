@@ -1,6 +1,6 @@
 // Coach des fêtes : fonctionnement hors connexion. Changer VERSION à chaque mise à jour.
 const PREFIXE = 'coach-des-fetes-';
-const VERSION = PREFIXE + '45b4c29dad';
+const VERSION = PREFIXE + '44feac55d1';
 const FICHIERS = [
  "./",
  "index.html",
@@ -15,7 +15,7 @@ const FICHIERS = [
 ];
 
 self.addEventListener('install', e => {
-  e.waitUntil(caches.open(VERSION).then(c => c.addAll(FICHIERS)).then(() => self.skipWaiting()));
+  e.waitUntil(caches.open(VERSION).then(c => c.addAll(FICHIERS.map(f => new Request(f, { cache: 'reload' })))).then(() => self.skipWaiting()));
 });
 
 // D'autres applications partagent la même adresse : on n'efface que nos propres copies.
@@ -28,9 +28,10 @@ self.addEventListener('activate', e => {
 self.addEventListener('fetch', e => {
   const q = e.request;
   if (q.method !== 'GET' || new URL(q.url).origin !== location.origin) return;
+  if (new URL(q.url).pathname.endsWith('/version.json')) return;
   if (q.mode === 'navigate') {
-    // La page : réseau d'abord pour recevoir les mises à jour, copie locale sinon.
-    e.respondWith(fetch(q).then(r => {
+    // La page : réseau d'abord, sans la copie du navigateur, pour recevoir les mises à jour ; copie locale sinon.
+    e.respondWith(fetch(q.url, { cache: 'no-store' }).then(r => {
       if (r.ok) { const copie = r.clone(); e.waitUntil(caches.open(VERSION).then(c => c.put('index.html', copie))); }
       return r;
     }).catch(() => caches.open(VERSION).then(c => c.match('index.html'))));
