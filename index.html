@@ -1894,7 +1894,7 @@ const mondeDe=v=>/^(ados|jeunes|adultes|seniors|grands)(-|$)/.exec(v)?.[1];
 const reprise=()=>{const x=D.step;if(!x)return'';const f=D.fetes.find(p=>p.id===x.f),n=quest(x).length;return`<section class="encours"><span>Réponses gardées</span><h2>${x.q==='bilan'?`Bilan de la fête${f?.nom?' '+esc(de_(f.nom)):''}`:x.edit?'Modification en cours':x.q==='grands'?NOMOCC[x.v.occ]?Maj(NOMOCC[x.v.occ]):'Un grand évènement':x.v.nom?`La fête ${esc(de_(x.v.nom))}`:'Ta nouvelle fête'}</h2><p>La question ${x.i+1} sur ${n} t’attend.</p><button data-a="reprend">Reprendre</button> <button class="lien" data-a="abandon">Abandonner</button></section>`};
 const actuelle=()=>{const p=P();if(!p)return'';const T=taches(p),n=T.find(t=>!p.done[t.id]),j=diff(today(),p.date);return`<section class="encours"><span>Fête en cours · ${j>1?`dans ${j} jours`:j===1?'demain':j===0?'aujourd’hui':'passée'}</span><h2>${esc(titre(p))}</h2><p>${j<0?'Il reste à savourer : fais le bilan quand tu veux.':n?`Prochaine étape : ${esc(n.t)}`:'Tout est prêt.'}</p><button data-a="go" data-v="${j<0?'bilan':'plan'}">Continuer</button></section>`};
 /* ---------- mises à jour : on compare, on propose, on ne recharge jamais sans un geste ---------- */
-const VERS='3eff62c682';let dernV=0,majInsiste=false;
+const VERS='81a9f9ad4a';let dernV=0,majInsiste=false;
 const enLigne=/^http/.test(location.protocol);
 if('serviceWorker'in navigator&&enLigne)navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{});
 const bandeau=()=>{if($('#maj'))return;const d=document.createElement('div');d.id='maj';d.setAttribute('role','status');d.innerHTML='<div class="w"><span><b>Nouvelle version</b> Tes fêtes restent en place.</span><button id="majok">Actualiser</button></div>';document.body.prepend(d);$('#majok').onclick=actualiser};
@@ -1931,9 +1931,10 @@ const panneau=()=>{const d=$('#bulle'),k=appareil(),ok=installee();
  <div class="row">${ok?'':'<button data-a="instcop">Copier l’adresse</button>'}<button data-a="infox">Fermer</button></div></div>`;
  if(!d.open)d.showModal();$('#btitre').focus();d.scrollTop=0};
 const INSTAL=()=>installee()?'':`<p id="inst"><button data-a="${invite?'installer':'instp'}" id="instb"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7.500 10.500L12 15l4.500-4.500M4 20h16"/></svg> Installer l’appli</button></p>`;
-/* adresse …/?installer : l'invitation s'ouvre d'elle-même, puis l'adresse redevient ordinaire */
-const viaLien=()=>{if(!/[?&]installer\b/.test(location.search))return;history.replaceState(history.state,'',location.pathname+location.hash);if(!poseeSurEcran())panneau()};
-const pied=()=>need(vue)?'<footer class="court"><div class="w"><button class="lien" data-a="go" data-v="sources">Sources et limites</button></div></footer>':`<footer><div class="w"><p class="sm">Des fêtes pour tous les âges, dès 3 ans. ${saved?'Tes fêtes restent enregistrées dans ce navigateur, sur cet appareil.':'Ton navigateur refuse l’enregistrement : tes fêtes disparaîtront à la fermeture.'}</p><button class="lien" data-a="go" data-v="sources">Sources et limites</button><p class="sm" id="vers">Version 15, du 23 décembre 2026</p></div></footer>`;
+/* adresse …/?installer : l'accueil et l'invitation passent avant un questionnaire commencé, qui reste gardé */
+const parInst=/[?&]installer\b/.test(location.search);if(parInst)history.replaceState(null,'',location.pathname+'#accueil');
+const viaLien=()=>{if(parInst)panneau()};
+const pied=()=>need(vue)?'<footer class="court"><div class="w"><button class="lien" data-a="go" data-v="sources">Sources et limites</button></div></footer>':`<footer><div class="w"><p class="sm">Des fêtes pour tous les âges, dès 3 ans. ${saved?'Tes fêtes restent enregistrées dans ce navigateur, sur cet appareil.':'Ton navigateur refuse l’enregistrement : tes fêtes disparaîtront à la fermeture.'}</p><button class="lien" data-a="go" data-v="sources">Sources et limites</button><p class="sm" id="vers">Version 16, du 23 décembre 2026</p></div></footer>`;
 /* arrondis cumulés : les lignes tombent juste sur le total */
 const PIECE=I('M12 3a9 9 0 1 0 .01 0M15 9a4 4 0 1 0 0 6M7.500 11h5M7.500 13.500h5');
 const rub=(id,k,ic,t,av,c,o,n)=>`<details class="etape ${k}" id="${id}" ${o?'open':''}><summary class="et">${ic}<div><b class="ti">${t}</b><span class="av">${av}</span>${n!=null?`<span class="jauge"><i style="width:${n*100}%"></i></span>`:''}</div></summary>${c}</details>`;
