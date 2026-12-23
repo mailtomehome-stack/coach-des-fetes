@@ -11,6 +11,10 @@ Bouton « Installer l'appli » sur l'accueil, ou lien direct : https://mailtomeh
 
 Après une première ouverture en ligne, elle fonctionne sans connexion.
 
+## D'un appareil à l'autre
+
+« Continuer sur un autre appareil » fait passer une fête par un code à viser ou par un lien, dans les deux sens. Dans l'adresse, la fête suit le signe # : le navigateur ne transmet pas cette partie au serveur. Lecture du code : jsQR 1.4.0 (Apache 2.0, corrigé pour les codes de version 23) ; dessin du code : qrcode-generator 2.0.4 (MIT).
+
 ## Données
 
 Fêtes, invités et photos restent dans le navigateur de l'appareil. Rien n'est envoyé à un serveur de l'application, et aucun outil de mesure d'audience n'est installé. L'hébergeur, GitHub, reçoit comme tout site les informations de connexion. Effacer les données du navigateur efface les fêtes. La page « Sauvegarder mes fêtes » en garde une copie dans un fichier, sans les photos, et la reprend sur un autre appareil.
