@@ -4,7 +4,7 @@ Une application gratuite, sans compte, pour organiser une fête pas à pas : enf
 
 ## Installer
 
-Ouvre l'adresse de l'application sur ton téléphone.
+Bouton « Installer l'appli » sur l'accueil, ou lien direct : https://mailtomehome-stack.github.io/coach-des-fetes/?installer
 
 - **iPhone ou iPad** : bouton Partager, puis « Sur l'écran d'accueil ».
 - **Android** : menu du navigateur, puis « Installer l'application » ou « Ajouter à l'écran d'accueil ».

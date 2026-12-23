@@ -5,6 +5,12 @@
  "description": "Organiser une fête pas à pas, à tout âge. Gratuit, sans compte.",
  "lang": "fr",
  "dir": "ltr",
+ "related_applications": [
+  {
+   "platform": "webapp",
+   "url": "https://mailtomehome-stack.github.io/coach-des-fetes/manifest.webmanifest"
+  }
+ ],
  "start_url": "./",
  "scope": "./",
  "display": "standalone",
