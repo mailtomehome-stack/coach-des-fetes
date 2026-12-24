@@ -17,7 +17,7 @@ Après une première ouverture en ligne, elle fonctionne sans connexion.
 
 ## Version PC Windows, à l'essai
 
-`pc/Envoyer-au-PC.exe` est un programme facultatif, non signé, qui relie le mobile et le PC par le Wi-Fi de la maison. Marche à suivre : https://mailtomehome-stack.github.io/coach-des-fetes/?windows. Il propose de s’installer à la première ouverture, sans droits d’administrateur.
+`pc/Envoyer-au-PC.exe` est l’installateur Windows, facultatif et non signé : il apporte Coach dans sa fenêtre et la liaison avec le mobile par le Wi-Fi de la maison. Marche à suivre : https://mailtomehome-stack.github.io/coach-des-fetes/?windows. Sans droits d’administrateur ; la liaison démarre avec Windows.
 
 ## Données
 
