@@ -15,7 +15,7 @@ Après une première ouverture en ligne, elle fonctionne sans connexion.
 
 « Continuer sur un autre appareil » fait passer une fête par un code à viser ou par un lien, dans les deux sens. Dans l'adresse, la fête suit le signe # : le navigateur ne transmet pas cette partie au serveur. Lecture du code : jsQR 1.4.0 (Apache 2.0, corrigé pour les codes de version 23) ; dessin du code : qrcode-generator 2.0.4 (MIT).
 
-## Version PC Windows, à l'essai
+## Version PC Windows
 
 `pc/Envoyer-au-PC.exe` est l’installateur Windows, facultatif et non signé : il apporte Coach dans sa fenêtre et la liaison avec le mobile par le Wi-Fi de la maison. Marche à suivre : https://mailtomehome-stack.github.io/coach-des-fetes/?windows. Sans droits d’administrateur ; la liaison démarre avec Windows.
 
