@@ -1,6 +1,6 @@
 // Coach des fêtes : fonctionnement hors connexion. Changer VERSION à chaque mise à jour.
 const PREFIXE = 'coach-des-fetes-';
-const VERSION = PREFIXE + '5918332c52';
+const VERSION = PREFIXE + '2a83023268';
 const FICHIERS = [
  "./",
  "index.html",
