@@ -34,7 +34,7 @@ Dans le dépôt : Settings, Pages, « Deploy from a branch », branche `main`, d
 ## Limites connues
 
 - Recettes : reprises de pages publiées, citées dans chaque fiche avec ce qui a été adapté. Quantités ramenées au nombre d'invités, étapes reformulées. Pas essayées en cuisine par l'auteur de l'application.
-- Fiches de traditions, de sécurité et de confort : pas encore relues par des personnes concernées ni par des professionnels.
+- Fiches de traditions, de sécurité et de confort : confrontées à leurs sources par une intelligence artificielle le 25 décembre 2026, pas encore relues par des personnes concernées ni par des professionnels.
 - Les sources et leurs dates figurent dans la page « Sources et limites ».
 
 ## Contenu
