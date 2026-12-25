@@ -1,6 +1,6 @@
 # Coach des fêtes
 
-Une application gratuite, sans compte, pour organiser une fête pas à pas : enfants, ados, adultes, seniors et grands évènements.
+Une application gratuite pour organiser une fête pas à pas : enfants, ados, adultes, seniors et grands évènements.
 
 ## Installer
 
