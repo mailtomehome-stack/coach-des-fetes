@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-5RNtQGrtOZmzlp3IeMfWLrXzXhTmZKqpzAWj0PRWCLA=' 'sha256-+73Mo2N+ZvoB5KBhgsAzFYN0CP05AWAINhQo00tEuzs='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src blob:; font-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self' http://127.0.0.1:47810 http://127.0.0.1:47811 http://127.0.0.1:47812 http://127.0.0.1:47813 http://*:47810 http://*:47811 http://*:47812 http://*:47813; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-1kj+vbR+P+ljSa+QKbBfB/nmfU0SEHocnlDy6lQHy8Y=' 'sha256-+73Mo2N+ZvoB5KBhgsAzFYN0CP05AWAINhQo00tEuzs='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src blob:; font-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self' http://127.0.0.1:47810 http://127.0.0.1:47811 http://127.0.0.1:47812 http://127.0.0.1:47813 http://*:47810 http://*:47811 http://*:47812 http://*:47813; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>Coach des fêtes</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Coach des fêtes : organiser une fête pas à pas, à tout âge. Gratuit : tes fêtes restent sur ton appareil.">
@@ -519,6 +519,16 @@ button.go:hover,.now button:not(.sec):hover{background-image:linear-gradient(115
 .vtit i{width:8px;height:8px;margin:-4px 4px 0 0;border:solid currentColor;border-width:0 1.8px 1.8px 0;transform:rotate(45deg);transition:transform .2s}.vtit[aria-expanded=true] i{transform:translateY(4px) rotate(225deg)}
 .vsous.pli .sous:not([aria-current]){display:none}
 @media(prefers-reduced-motion:reduce){.vtit i{transition:none}}
+.bur[data-amb=commun]{--tv:300;--tw:250}.bur:not([data-amb=commun]){--tv:var(--tk);--tw:calc(var(--tk) + 24)}
+.bur.bur.bur[data-mode=sombre] .volet{background:linear-gradient(170deg,oklch(.33 .066 var(--tv)),oklch(.25 .055 var(--tw)));box-shadow:inset -1px 0 0 #ffffff1f}
+.bur.bur.bur .volet .rub{--rf:#0000}
+.bur.bur.bur:not([data-mode=sombre]) .volet{--ac:oklch(.86 .07 var(--tv));background:radial-gradient(120% 60% at 100% 0,#ffffff24,#0000 70%),linear-gradient(170deg,oklch(.47 .095 var(--tv)),oklch(.39 .09 var(--tw)));box-shadow:inset -1px 0 0 #ffffff33}
+.bur.bur.bur:not([data-mode=sombre]) .volet button[aria-current]{background:#ffffff1a}
+.bur.bur.bur:not([data-mode=sombre]) .volet .rub{--rc:#fff;opacity:.22}
+.bur.bur.bur:not([data-mode=sombre]) .volet .vfete span{color:inherit}
+.bur.bur.bur[data-mode=sombre] .volet button[aria-current]{background:#ffffff24;box-shadow:inset 3px 0 0 oklch(.82 .08 var(--tv))}
+.bur.bur.bur[data-amb=jeunes]:not([data-mode=sombre]) .volet{--tv:28;--tw:8}
+.bur.bur.bur[data-amb=adultes]:not([data-mode=sombre]) .volet{--tv:8;--tw:348}
 #maj{position:sticky;top:0;z-index:40;background:var(--h);color:var(--hi);font-family:var(--tb)}#maj .w{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:8px;padding-bottom:8px}#maj span{font-size:15px;line-height:1.3}#maj b{display:block;font-size:16px}#maj button{background:var(--hi);color:var(--h);min-height:44px;padding:8px 16px;font-size:16px;flex:none;box-shadow:none}
 #inst{display:block!important;margin:14px 0 0!important}#instb{display:inline-flex;align-items:center;gap:8px;min-height:46px}#instp ol{padding-left:1.3em;margin:8px 0}#instp li{margin:6px 0}#instp h3{margin:14px 0 4px}
 </style></head><body>
@@ -2243,7 +2253,7 @@ const mondeDe=v=>/^(ados|jeunes|adultes|seniors|grands)(-|$)/.exec(v)?.[1];
 const reprise=()=>{finEd();const x=D.step;if(!x)return'';const f=D.fetes.find(p=>p.id===x.f),n=quest(x).length;return`<section class="encours"><span>Réponses gardées</span><h2>${x.q==='bilan'?`Bilan de la fête${f?.nom?' '+esc(de_(f.nom)):''}`:x.edit?'Modification en cours':x.q==='grands'?NOMOCC[x.v.occ]?Maj(NOMOCC[x.v.occ]):'Un grand évènement':x.v.nom?`La fête ${esc(de_(x.v.nom))}`:'Ta nouvelle fête'}</h2><p>La question ${x.i+1} sur ${n} t’attend.</p><button data-a="reprend">Reprendre</button> <button class="lien" data-a="abandon">Abandonner</button></section>`};
 const actuelle=()=>{const p=P();if(!p)return'';const T=tachesV(p),n=T.find(t=>!p.done[t.id]),j=jourP(p);return`<section class="encours"><span>Fête en cours · ${j>1?`dans ${j} jours`:j===1?'demain':j===0?'aujourd’hui':'passée'}</span><h2>${esc(titre(p))}</h2><p>${j<0?'Il reste à savourer : fais le bilan quand tu veux.':n?`Prochaine étape : ${esc(n.t)}`:'Tout est prêt.'}</p><button data-a="go" data-v="${j<0?'bilan':'plan'}">Continuer</button></section>`};
 /* ---------- mises à jour : on compare, on propose, on ne recharge jamais sans un geste ---------- */
-const VERS='483505724f';let dernV=0,majInsiste=false;
+const VERS='8efe082baa';let dernV=0,majInsiste=false;
 const enLigne=/^http/.test(location.protocol);
 if('serviceWorker'in navigator&&enLigne)navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{});
 const bandeau=()=>{if($('#maj'))return;const d=document.createElement('div');d.id='maj';d.setAttribute('role','status');d.innerHTML='<div class="w"><span><b>Nouvelle version</b> Tes fêtes restent en place.</span><button id="majok">Actualiser</button></div>';document.body.prepend(d);$('#majok').onclick=actualiser};
@@ -2285,7 +2295,7 @@ const INSTAL=()=>installee()||surWin()?'':`<p id="inst"><button data-a="${invite
 /* adresse …/?installer : l'accueil et l'invitation passent avant un questionnaire commencé, qui reste gardé */
 const parInst=/[?&]installer\b/.test(location.search);if(parInst)history.replaceState(null,'',location.pathname+'#accueil');
 const viaLien=()=>{if(parInst)surWin()?A.pcwin():panneau()};
-const pied=()=>need(vue)?'<footer class="court"><div class="w"><button class="lien" data-a="go" data-v="sources">Sources et limites</button><button class="lien" data-a="go" data-v="apropos">À propos</button></div></footer>':`<footer><div class="w"><p class="sm">Des fêtes pour tous les âges, dès 3 ans. ${saved?'Tes fêtes restent enregistrées dans ce navigateur, sur cet appareil.':'Ton navigateur refuse l’enregistrement : tes fêtes disparaîtront à la fermeture.'}</p><button class="lien" data-a="go" data-v="sources">Sources et limites</button><button class="lien" data-a="go" data-v="apropos">À propos</button><p class="sm" id="vers">Version 49, du 26 décembre 2026</p></div></footer>`;
+const pied=()=>need(vue)?'<footer class="court"><div class="w"><button class="lien" data-a="go" data-v="sources">Sources et limites</button><button class="lien" data-a="go" data-v="apropos">À propos</button></div></footer>':`<footer><div class="w"><p class="sm">Des fêtes pour tous les âges, dès 3 ans. ${saved?'Tes fêtes restent enregistrées dans ce navigateur, sur cet appareil.':'Ton navigateur refuse l’enregistrement : tes fêtes disparaîtront à la fermeture.'}</p><button class="lien" data-a="go" data-v="sources">Sources et limites</button><button class="lien" data-a="go" data-v="apropos">À propos</button><p class="sm" id="vers">Version 50, du 26 décembre 2026</p></div></footer>`;
 /* arrondis cumulés : les lignes tombent juste sur le total */
 const PIECE=I('M12 3a9 9 0 1 0 .01 0M15 9a4 4 0 1 0 0 6M7.500 11h5M7.500 13.500h5');
 const rub=(id,k,ic,t,av,c,o,n)=>`<details class="etape ${k}" id="${id}" ${o?'open':''}><summary class="et">${ic}<div><b class="ti">${t}</b><span class="av">${av}</span>${n!=null?`<span class="jauge"><i style="width:${n*100}%"></i></span>`:''}</div></summary>${c}</details>`;
@@ -2825,7 +2835,7 @@ let apv='';
 const APIC={"Imaginer": "M12 3.5l1.9 5.6 5.6 1.9-5.6 1.9L12 18.5l-1.9-5.6L4.500 11l5.600-1.900zM19 16.500v4M17 18.500h4", "Préparer": "M4 6.500l1.500 1.500L8.500 5M4 12.500l1.500 1.500 3-3M4 18.500l1.500 1.500 3-3M12 6.500h8M12 12.500h8M12 18.500h8", "Vivre": "M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.400 1.400M17 17l1.400 1.400M5.600 18.400l1.400-1.400M17 7l1.400-1.400", "Garder": "M12 20s-7.500-4.600-7.500-10.200A4.200 4.200 0 0 1 12 7.300a4.200 4.200 0 0 1 7.500 2.500C19.500 15.400 12 20 12 20z"};
 const APCARTES=[['Imaginer','Quelques questions, un plan.','Des 3 ans d’un enfant au mariage des grands, le coach bâtit un plan d’après tes réponses.'],['Préparer','Chaque chose en son temps.','Invités, budget, menus, courses : tu avances étape par étape, et tout se modifie.'],['Vivre','Le jour J, l’esprit libre.','Le déroulé égrène les moments clés, et une page t’aide à retourner les imprévus.'],['Garder','Tes fêtes restent chez toi.','Tout demeure sur cet appareil. Sauvegarder, effacer : tu gardes la main.']];
 /* version : l'appli installable remplace VINFO et chercheMaj (maj.js) */
-const VINFO={n:'Version 49',d:'du 26 décembre 2026'};
+const VINFO={n:'Version 50',d:'du 26 décembre 2026'};
 let majE='',majN=null;
 const MAJT={'':['','Vérifier la mise à jour'],cherche:['Je regarde…','Un instant…'],ajour:['C’est la dernière version.','Vérifier de nouveau'],neuve:['Une version plus récente t’attend. Tes fêtes restent en place.','Mettre à jour'],hors:['Pas de connexion pour l’instant. L’appli marche quand même : réessaie plus tard.','Réessayer'],err:['La vérification n’a pas abouti. Réessaie dans un moment.','Réessayer']};
 const peintMaj=()=>{const b=$('#majv');if(!b)return;const[t,l]=MAJT[majE];$('#majt').textContent=majE==='neuve'&&majN?`La version ${majN} t’attend. Tes fêtes restent en place.`:t;b.textContent=l;b.classList.toggle('neuf',majE==='neuve');b.setAttribute('aria-disabled',majE==='cherche')};
