@@ -1,10 +1,10 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-tAtdac2zmkwpTuc6YZrbh9C32BvJLDD7ym3Gkst72pw=' 'sha256-+73Mo2N+ZvoB5KBhgsAzFYN0CP05AWAINhQo00tEuzs='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src blob:; font-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self' http://127.0.0.1:47810 http://127.0.0.1:47811 http://127.0.0.1:47812 http://127.0.0.1:47813 http://*:47810 http://*:47811 http://*:47812 http://*:47813 https://odomino.goatcounter.com/count; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-ybCt29TsmDJ9vZJl7DGbl/7l7ZB26RDy3sNwn+vvwfk=' 'sha256-+73Mo2N+ZvoB5KBhgsAzFYN0CP05AWAINhQo00tEuzs='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src blob:; font-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self' http://127.0.0.1:47810 http://127.0.0.1:47811 http://127.0.0.1:47812 http://127.0.0.1:47813 http://*:47810 http://*:47811 http://*:47812 http://*:47813 https://odomino.goatcounter.com/count; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>Coach des fêtes</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Coach des fêtes : organiser une fête pas à pas, à tout âge. Gratuit : tes fêtes restent sur ton appareil.">
-<meta name="theme-color" content="#e6cdd6">
+<meta name="theme-color" media="(max-width:1079.98px)" content="#301e5b"><meta name="theme-color" content="#e6cdd6">
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icones/icone-192.png">
 <link rel="apple-touch-icon" href="icones/icone-180.png">
@@ -577,6 +577,23 @@ button.go:hover,.now button:not(.sec):hover{background-image:linear-gradient(115
 .cpt{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:14px 0}.cpt div{padding:12px 14px;border-radius:14px;box-shadow:inset 0 0 0 1px var(--fil)}.cpt dt{font-size:15px;color:var(--mut)}.cpt dd{margin:2px 0 0;font:600 22px/1.2 var(--tb);font-variant-numeric:tabular-nums}.cpt .dispo{background:var(--r);color:var(--on);box-shadow:none}.cpt .dispo dt{color:inherit}.cpt .plus{box-shadow:inset 0 0 0 2px var(--r)}
 @media(min-width:760px){.cpt{grid-template-columns:repeat(4,1fr)}}
 .bud span .sm{display:block;font-weight:400}.bud i.jau{background:color-mix(in srgb,var(--r),transparent 84%);overflow:hidden}.bud i.jau i{display:block;height:100%;border-radius:99px}.ntp{margin:12px 0 4px}.tu.tu{display:none!important}.fini{margin:0 0 14px}.fini p{margin:0 0 2px}.fini .lien{padding-left:0}.fict{margin:0 0 14px}.jaune.fict{padding:14px 16px 6px}.fict p{margin:0}.fict .row{margin:2px 0 0;gap:4px 18px}.fict .lien{margin:0;padding-left:0;padding-right:0}.vers{list-style:none;margin:12px 0;padding:0}.vers li{padding:12px 14px;margin:0 0 10px;border-radius:14px;box-shadow:inset 0 0 0 1px var(--fil)}.vers li.ok{background:color-mix(in srgb,var(--r),transparent 92%)}.vt{display:flex;align-items:center;justify-content:space-between;gap:10px}.vt .ch{display:flex;align-items:center;gap:8px;margin:0;padding:0;border:0}.vers .vt label{margin:0}.vers .duo2 label{margin-top:4px;font-size:15px}.vers .duo2>div{min-width:0}.vers input[type=date]{min-width:0}.vt b{flex:1;min-width:0}.vers .lien{margin:0;min-height:44px;font-size:15px}.vers .duo2{display:grid;grid-template-columns:4fr 6fr;gap:12px}
+/* mobile : bleu nuit et or, repris du volet de l'ordinateur */
+@media(max-width:1079.98px){
+:root{--nuit:radial-gradient(130% 210px at 104% -40px,oklch(.84 .14 70/.92),oklch(.5 .15 24/.5) 32%,oklch(.42 .14 5/.26) 54%,oklch(.45 .13 340/0) 100%),linear-gradient(174deg,oklch(.295 .105 292),oklch(.245 .105 276) 45%,oklch(.21 .09 264));--orn:oklch(.89 .12 80);--ivo:#fdf3ea}
+:root:root:root:not(.bur) nav.tabs{background:radial-gradient(70% 90px at 100% 118%,oklch(.7 .15 55/.4),oklch(.5 .15 20/.14) 55%,#0000 100%),linear-gradient(174deg,oklch(.27 .105 284),oklch(.21 .09 264));box-shadow:0 -1px 0 oklch(.89 .12 80/.35)}
+:root:root:root:not(.bur) nav.tabs button{color:oklch(.9 .025 285);position:relative}
+:root:root:root:not(.bur) nav.tabs button[aria-current]{color:var(--orn)}
+:root:root:root:not(.bur) nav.tabs button[aria-current]::before{content:'';position:absolute;top:-6px;left:50%;width:30px;height:3px;margin-left:-15px;border-radius:0 0 3px 3px;background:var(--orn)}
+/* A. Horizon : l'en-tête porte le ciel, le ruban devient or */
+:root:root:root:not(.bur) #app>header{position:relative;isolation:isolate;color:var(--ivo);--ink:var(--ivo);--r:oklch(.88 .12 78);--i1:oklch(.93 .09 92);--i2:oklch(.8 .13 55)}
+:root:root:root:not(.bur) #app>header::before{content:'';position:absolute;z-index:-1;inset:0;background:var(--nuit);border-radius:0 0 22px 22px}
+:root:root:root:not(.bur)[data-vue=accueil] #app>header::before{height:176px;border-radius:0 0 30px 30px}
+:root:root:root:not(.bur) #app>header :is(.logo,#mode){color:var(--ivo)}
+:root:root:root:not(.bur) .rond .rub{--rc:oklch(.8 .13 68);--rf:oklch(.3 .1 285);--i1:oklch(.93 .09 92);--i2:oklch(.72 .15 40)}
+:root:root:root:not(.bur)[data-vue=accueil] #app:has(.rond:not(.bref))>header::before{height:232px}
+:root:root:root:not(.bur) .rond:not(.bref) .rub{height:172px}
+:root:root:root:not(.bur) .rond h1{margin-top:34px}
+}
 #maj{position:sticky;top:0;z-index:40;background:linear-gradient(100deg,color-mix(in oklab,var(--h) 80%,#000) ,var(--h) 58%,color-mix(in oklab,var(--h) 74%,#e58a3c));color:var(--hi);font-family:var(--tb)}#maj .w{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:8px;padding-bottom:8px}#maj span{font-size:15px;line-height:1.3}#maj b{display:block;font-size:16px}#maj button{background:var(--hi);color:var(--h);min-height:44px;padding:8px 16px;font-size:16px;flex:none;box-shadow:none}
 #inst{display:block!important;margin:14px 0 0!important}#instb{display:inline-flex;align-items:center;gap:8px;min-height:46px}#instp ol{padding-left:1.3em;margin:8px 0}#instp li{margin:6px 0}#instp h3{margin:14px 0 4px}
 </style></head><body>
@@ -2387,7 +2404,7 @@ const mondeDe=v=>/^(ados|jeunes|adultes|seniors|grands)(-|$)/.exec(v)?.[1];
 const reprise=()=>{finEd();const x=D.step;if(!x)return'';const f=D.fetes.find(p=>p.id===x.f),n=quest(x).length;return`<section class="encours"><span>Réponses gardées</span><h2>${x.q==='bilan'?`Bilan de la fête${f?.nom?' '+esc(de_(f.nom)):''}`:x.edit?'Modification en cours':x.q==='grands'?NOMOCC[x.v.occ]?Maj(NOMOCC[x.v.occ]):'Un grand évènement':x.v.nom?`La fête ${esc(de_(x.v.nom))}`:'Ta nouvelle fête'}</h2><p>La question ${x.i+1} sur ${n} t’attend.</p><button data-a="reprend">Reprendre</button> <button class="lien" data-a="abandon">Abandonner</button></section>`};
 const actuelle=()=>{const p=P();if(!p)return'';const T=tachesV(p),n=T.find(t=>!p.done[t.id]),j=jourP(p);return`<section class="encours"><span>Fête en cours · ${j>1?`dans ${j} jours`:j===1?'demain':j===0?'aujourd’hui':'passée'}</span><h2>${esc(titre(p))}</h2><p>${j<0?'Il reste à savourer : fais le bilan quand tu veux.':n?`Prochaine étape : ${esc(n.t)}`:'Tout est prêt.'}</p><button data-a="go" data-v="${j<0?'bilan':'plan'}">Continuer</button></section>`};
 /* ---------- mises à jour : on compare, on propose, on ne recharge jamais sans un geste ---------- */
-const VERS='95d2a5d42c';let dernV=0,majInsiste=false;
+const VERS='3b9ccc967a';let dernV=0,majInsiste=false;
 const enLigne=/^http/.test(location.protocol);
 if('serviceWorker'in navigator&&enLigne)navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{});
 const bandeau=()=>{if($('#maj'))return;const d=document.createElement('div');d.id='maj';d.setAttribute('role','status');d.innerHTML='<div class="w"><span><b>Nouvelle version</b> Tes fêtes restent en place.</span><button id="majok">Actualiser</button></div>';document.body.prepend(d);$('#majok').onclick=actualiser};
@@ -2430,7 +2447,7 @@ const INSTAL=()=>installee()||surWin()?'':`<p id="inst"><button data-a="${invite
 /* adresse …/?installer : l'accueil et l'invitation passent avant un questionnaire commencé, qui reste gardé */
 const parInst=/[?&]installer\b/.test(location.search);if(parInst)history.replaceState(null,'',location.pathname+'#accueil');
 const viaLien=()=>{if(parInst)surWin()?A.pcwin():panneau()};
-const pied=()=>need(vue)?'<footer class="court"><div class="w"><button class="lien" data-a="go" data-v="sources">Sources et limites</button><button class="lien" data-a="go" data-v="apropos">À propos</button></div></footer>':`<footer><div class="w"><p class="sm">Des fêtes pour tous les âges, dès 3 ans. ${saved?'Tes fêtes restent enregistrées dans ce navigateur, sur cet appareil.':'Ton navigateur refuse l’enregistrement : tes fêtes disparaîtront à la fermeture.'}</p><button class="lien" data-a="go" data-v="sources">Sources et limites</button><button class="lien" data-a="go" data-v="apropos">À propos</button><p class="sm" id="vers">Version 64, du 26 décembre 2026</p></div></footer>`;
+const pied=()=>need(vue)?'<footer class="court"><div class="w"><button class="lien" data-a="go" data-v="sources">Sources et limites</button><button class="lien" data-a="go" data-v="apropos">À propos</button></div></footer>':`<footer><div class="w"><p class="sm">Des fêtes pour tous les âges, dès 3 ans. ${saved?'Tes fêtes restent enregistrées dans ce navigateur, sur cet appareil.':'Ton navigateur refuse l’enregistrement : tes fêtes disparaîtront à la fermeture.'}</p><button class="lien" data-a="go" data-v="sources">Sources et limites</button><button class="lien" data-a="go" data-v="apropos">À propos</button><p class="sm" id="vers">Version 65, du 26 décembre 2026</p></div></footer>`;
 /* arrondis cumulés : les lignes tombent juste sur le total */
 const PIECE=I('M12 3a9 9 0 1 0 .01 0M15 9a4 4 0 1 0 0 6M7.500 11h5M7.500 13.500h5');
 const rub=(id,k,ic,t,av,c,o,n)=>`<details class="etape ${k}" id="${id}" ${o?'open':''}><summary class="et">${ic}<div><b class="ti">${t}</b><span class="av">${av}</span>${n!=null?`<span class="jauge"><i style="width:${n*100}%"></i></span>`:''}</div></summary>${c}</details>`;
@@ -2993,7 +3010,7 @@ let apv='';
 const APIC={"Imaginer": "M12 3.5l1.9 5.6 5.6 1.9-5.6 1.9L12 18.5l-1.9-5.6L4.500 11l5.600-1.900zM19 16.500v4M17 18.500h4", "Préparer": "M4 6.500l1.500 1.500L8.500 5M4 12.500l1.500 1.500 3-3M4 18.500l1.500 1.500 3-3M12 6.500h8M12 12.500h8M12 18.500h8", "Vivre": "M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.400 1.400M17 17l1.400 1.400M5.600 18.400l1.400-1.400M17 7l1.400-1.400", "Garder": "M12 20s-7.500-4.600-7.500-10.200A4.200 4.200 0 0 1 12 7.300a4.200 4.200 0 0 1 7.500 2.500C19.500 15.400 12 20 12 20z"};
 const APCARTES=[['Imaginer','Quelques questions, un plan.','Des 3 ans d’un enfant au mariage des grands, le coach bâtit un plan d’après tes réponses.'],['Préparer','Chaque chose en son temps.','Invités, budget, menus, courses : tu avances étape par étape, et tout se modifie.'],['Vivre','Le jour J, l’esprit libre.','Le déroulé égrène les moments clés, et une page t’aide à retourner les imprévus.'],['Garder','Tes fêtes restent chez toi.','Elles demeurent sur cet appareil. Sauvegarder, effacer : tu gardes la main.']];
 /* version : l'appli installable remplace VINFO et chercheMaj (maj.js) */
-const VINFO={n:'Version 64',d:'du 26 décembre 2026'};
+const VINFO={n:'Version 65',d:'du 26 décembre 2026'};
 let majE='',majN=null;
 const MAJT={'':['','Vérifier la mise à jour'],cherche:['Je regarde…','Un instant…'],ajour:['C’est la dernière version.','Vérifier de nouveau'],neuve:['Une version plus récente t’attend. Tes fêtes restent en place.','Mettre à jour'],hors:['Pas de connexion pour l’instant. L’appli marche quand même : réessaie plus tard.','Réessayer'],err:['La vérification n’a pas abouti. Réessaie dans un moment.','Réessayer']};
 const peintMaj=()=>{const b=$('#majv');if(!b)return;const[t,l]=MAJT[majE];$('#majt').textContent=majE==='neuve'&&majN?`La version ${majN} t’attend. Tes fêtes restent en place.`:t;b.textContent=l;b.classList.toggle('neuf',majE==='neuve');b.setAttribute('aria-disabled',majE==='cherche')};
