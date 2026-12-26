@@ -1,6 +1,6 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-4Bx7hBrYNt2vimTT2QVbNfp4vdmCddZIpeQhE6ET2o4=' 'sha256-+73Mo2N+ZvoB5KBhgsAzFYN0CP05AWAINhQo00tEuzs='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src blob:; font-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self' http://127.0.0.1:47810 http://127.0.0.1:47811 http://127.0.0.1:47812 http://127.0.0.1:47813 http://*:47810 http://*:47811 http://*:47812 http://*:47813 https://odomino.goatcounter.com/count; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'sha256-eENcE1gmrTWS2B66lvjdISUZrwt0bmvCygdRo3VCN2s=' 'sha256-+73Mo2N+ZvoB5KBhgsAzFYN0CP05AWAINhQo00tEuzs='; style-src 'unsafe-inline'; img-src 'self' data: blob:; media-src blob:; font-src 'self'; manifest-src 'self'; worker-src 'self'; connect-src 'self' http://127.0.0.1:47810 http://127.0.0.1:47811 http://127.0.0.1:47812 http://127.0.0.1:47813 http://*:47810 http://*:47811 http://*:47812 http://*:47813 https://odomino.goatcounter.com/count; base-uri 'none'; form-action 'none'; object-src 'none'">
 <title>Coach des fêtes</title>
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="description" content="Coach des fêtes : organiser une fête pas à pas, à tout âge. Gratuit : tes fêtes restent sur ton appareil.">
@@ -627,6 +627,18 @@ button.go:hover,.now button:not(.sec):hover{background-image:linear-gradient(115
 .persr{text-align:center;margin:2px 0 0}.persr .lien{font-size:15px}.rbl{display:grid;gap:8px;margin:14px 0 6px;padding:0;list-style:none}.rbl>li{background:var(--bg);border-radius:18px;box-shadow:var(--ombre);padding:4px 14px}.rbl .ch{align-items:center;padding:8px 0;gap:12px}.rbl label{display:grid;gap:1px;cursor:pointer;font-weight:600}.rbl label .sm{font-weight:400}.rbl li.off label b{font-weight:500}.rbc{border-top:1px solid color-mix(in srgb,var(--r),transparent 72%);padding:10px 0 8px}.rbc p{margin:0 0 6px}.rbc p:focus{outline:none}.rbc .row{margin:8px 0 4px}.masqn{margin:0 0 12px}.masqn .lien{padding:4px 6px}
 @media(min-width:700px){.rbl{grid-template-columns:1fr 1fr;align-items:start}}
 .volet .vsous .sous[data-v=rubriques]{grid-column:1/-1;overflow-wrap:normal}
+
+/* accueil : une à six tuiles, rangées toujours pleines */
+.portes:empty{display:none}.perst{text-align:center;margin:12px 0 0}.perst .lien{font-size:15px}
+.bur .perst{text-align:left;margin:14px 0 0}.bur .perst .lien{padding-left:0}
+:root:not(.bur) :is(.portes,.portes+.porteg):is([data-n="1"],[data-n="2"],[data-n="3"]):is(.porteg),:root:not(.bur) .portes:is([data-n="1"],[data-n="2"],[data-n="3"]) button{min-height:104px}
+.bur .gr.seul .portes:is([data-n="5"]){grid-template-columns:repeat(6,minmax(0,1fr))}.bur .gr.seul .portes[data-n="5"]>*{grid-column:span 2}.bur .gr.seul .portes[data-n="5"]>:nth-child(n+4){grid-column:span 3}
+.bur .gr.seul .portes:is([data-n="4"],[data-n="2"]){grid-template-columns:repeat(2,minmax(0,1fr))}.bur .gr.seul .portes[data-n="1"]{grid-template-columns:minmax(0,1fr)}
+.bur .gr:not(.seul) .portes:is([data-n="5"],[data-n="3"],[data-n="1"])>:last-child{grid-column:1/-1}
+.bur.bur.bur .portes:not([data-n="6"]) :is(button,.porteg)::before{background-size:min(100%,370px) auto}
+.bur .portes:is([data-n="1"],[data-n="2"],[data-n="3"]) :is(button,.porteg){min-height:clamp(160px,24vh,230px)}
+@media(max-width:350px){:root:not(.bur) .porteg.porteg b{font-size:22px}}
+@media(min-width:1080px) and (max-width:1240px){.bur .gr:not(.seul) .portes .porteg b{font-size:27px;letter-spacing:-.03em}}
 #maj{position:sticky;top:0;z-index:40;background:linear-gradient(100deg,color-mix(in oklab,var(--h) 80%,#000) ,var(--h) 58%,color-mix(in oklab,var(--h) 74%,#e58a3c));color:var(--hi);font-family:var(--tb)}#maj .w{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:8px;padding-bottom:8px}#maj span{font-size:15px;line-height:1.3}#maj b{display:block;font-size:16px}#maj button{background:var(--hi);color:var(--h);min-height:44px;padding:8px 16px;font-size:16px;flex:none;box-shadow:none}
 #inst{display:block!important;margin:14px 0 0!important}#instb{display:inline-flex;align-items:center;gap:8px;min-height:46px}#instp ol{padding-left:1.3em;margin:8px 0}#instp li{margin:6px 0}#instp h3{margin:14px 0 4px}
 </style></head><body>
@@ -2425,7 +2437,7 @@ const mondeDe=v=>/^(ados|jeunes|adultes|seniors|grands)(-|$)/.exec(v)?.[1];
 const reprise=()=>{finEd();const x=D.step;if(!x)return'';const f=D.fetes.find(p=>p.id===x.f),n=quest(x).length;return`<section class="encours"><span>Réponses gardées</span><h2>${x.q==='bilan'?`Bilan de la fête${f?.nom?' '+esc(de_(f.nom)):''}`:x.edit?'Modification en cours':x.q==='grands'?NOMOCC[x.v.occ]?Maj(NOMOCC[x.v.occ]):'Un grand évènement':x.v.nom?`La fête ${esc(de_(x.v.nom))}`:'Ta nouvelle fête'}</h2><p>La question ${x.i+1} sur ${n} t’attend.</p><button data-a="reprend">Reprendre</button> <button class="lien" data-a="abandon">Abandonner</button></section>`};
 const actuelle=()=>{const p=P();if(!p)return'';const T=tachesV(p),n=T.find(t=>!p.done[t.id]),j=jourP(p);return`<section class="encours"><span>${j<0?'Fête passée':`Fête en cours · ${j>1?`dans ${j} jours`:j===1?'demain':'aujourd’hui'}`}</span><h2>${esc(titre(p))}</h2><p>${j<0?p.bilan?'Ton bilan et ta carte souvenir t’attendent.':p.bilb?'Ton bilan est commencé : tu reprends où tu en étais.':'Il reste à savourer : fais le bilan quand tu veux.':n?`Prochaine étape : ${esc(n.t)}`:'Tout est prêt.'}</p><button data-a="go" data-v="${j<0?'bilan':'plan'}">Continuer</button></section>`};
 /* ---------- mises à jour : on compare, on propose, on ne recharge jamais sans un geste ---------- */
-const VERS='a6e8b3bb97';let dernV=0,majInsiste=false;
+const VERS='4564f7981c';let dernV=0,majInsiste=false;
 const enLigne=/^http/.test(location.protocol);
 if('serviceWorker'in navigator&&enLigne)navigator.serviceWorker.register('sw.js',{updateViaCache:'none'}).catch(()=>{});
 const bandeau=()=>{if($('#maj'))return;const d=document.createElement('div');d.id='maj';d.setAttribute('role','status');d.innerHTML='<div class="w"><span><b>Nouvelle version</b> Tes fêtes restent en place.</span><button id="majok">Actualiser</button></div>';document.body.prepend(d);$('#majok').onclick=actualiser};
@@ -2468,7 +2480,7 @@ const INSTAL=()=>installee()||surWin()?'':`<p id="inst"><button data-a="${invite
 /* adresse …/?installer : l'accueil et l'invitation passent avant un questionnaire commencé, qui reste gardé */
 const parInst=/[?&]installer\b/.test(location.search);if(parInst)history.replaceState(null,'',location.pathname+'#accueil');
 const viaLien=()=>{if(parInst)surWin()?A.pcwin():panneau()};
-const pied=()=>need(vue)?'<footer class="court"><div class="w"><button class="lien" data-a="go" data-v="sources">Sources et limites</button><button class="lien" data-a="go" data-v="apropos">À propos</button></div></footer>':`<footer><div class="w"><p class="sm">Des fêtes pour tous les âges, dès 3 ans. ${saved?'Tes fêtes restent enregistrées dans ce navigateur, sur cet appareil.':'Ton navigateur refuse l’enregistrement : tes fêtes disparaîtront à la fermeture.'}</p><button class="lien" data-a="go" data-v="sources">Sources et limites</button><button class="lien" data-a="go" data-v="apropos">À propos</button><p class="sm" id="vers">Version 70, du 26 décembre 2026</p></div></footer>`;
+const pied=()=>need(vue)?'<footer class="court"><div class="w"><button class="lien" data-a="go" data-v="sources">Sources et limites</button><button class="lien" data-a="go" data-v="apropos">À propos</button></div></footer>':`<footer><div class="w"><p class="sm">Des fêtes pour tous les âges, dès 3 ans. ${saved?'Tes fêtes restent enregistrées dans ce navigateur, sur cet appareil.':'Ton navigateur refuse l’enregistrement : tes fêtes disparaîtront à la fermeture.'}</p><button class="lien" data-a="go" data-v="sources">Sources et limites</button><button class="lien" data-a="go" data-v="apropos">À propos</button><p class="sm" id="vers">Version 71, du 26 décembre 2026</p></div></footer>`;
 /* arrondis cumulés : les lignes tombent juste sur le total */
 const PIECE=I('M12 3a9 9 0 1 0 .01 0M15 9a4 4 0 1 0 0 6M7.500 11h5M7.500 13.500h5');
 const rub=(id,k,ic,t,av,c,o,n)=>`<details class="etape ${k}" id="${id}" ${o?'open':''}><summary class="et">${ic}<div><b class="ti">${t}</b><span class="av">${av}</span>${n!=null?`<span class="jauge"><i style="width:${n*100}%"></i></span>`:''}</div></summary>${c}</details>`;
@@ -2633,15 +2645,22 @@ const texte=(p,m,ton)=>p.mt?.[ton]?.[m]??(ton===tonD(p)?modele(p,m):msgT(p,m,ton
 const noteTxt=(p,m,ton,v)=>{if(ton===tonD(p))p[m==='inv'?'msg':'msgr']=v;else((p.mt||={})[ton]||={})[m]=v};
 let tonv='';
 const CHTON=(sel,a,x='')=>`<div class="chips tons" role="group" aria-label="Ton du message">${Object.entries(TONS).map(([k,t])=>`<button data-a="${a}" data-v="${k}" ${x} id="${a}-${k}" aria-pressed="${sel===k}">${t[0]}</button>`).join('')}</div>`;
-const voisins=a=>`<h2>Voir une autre ambiance</h2><div class="chips">${[['enfants','Enfants'],...Object.entries(MONDES).map(([k,m])=>[k,m.t]),['grands','Grands évènements']].filter(x=>x[0]!==a).map(x=>`<button data-a="go" data-v="${x[0]}">${x[1]}</button>`).join('')}</div>`;
+/* ---------- tuiles de l'accueil : choix gardé sur l'appareil, au moins une reste ; aucune fête n'est touchée ---------- */
+const TUIA=[['enfants','Enfants','De 3 à 12 ans'],['ados','Ados','De 13 à 17 ans'],['jeunes','Jeunes adultes','De 18 à 29 ans'],['adultes','Adultes','De 30 à 64 ans'],['seniors','Seniors','Dès 65 ans'],['grands','Grands évènements','Mariage, baptême, Noël…']];
+let masT=[];
+const lisT=()=>{try{const x=JSON.parse(localStorage.getItem('coach-fetes-tuiles'));if(Array.isArray(x))masT=x;else if(x===null)masT=[]}catch{}const l=TUIA.map(x=>x[0]).filter(k=>masT.includes(k));return l.length<TUIA.length?l:[]};
+const poseT=l=>{masT=l;try{l.length?localStorage.setItem('coach-fetes-tuiles',JSON.stringify(l)):localStorage.removeItem('coach-fetes-tuiles')}catch{}};
+const voitT=k=>!lisT().includes(k);
+const LIENT=()=>{const n=lisT().length;return`<p class="perst"><button class="lien" data-a="go" data-v="tuiles" id="tu-accueil">Personnaliser l’accueil${n?` (${n} masquée${s_(n)})`:''}</button></p>`};
+const voisins=a=>{const L=[['enfants','Enfants'],...Object.entries(MONDES).map(([k,m])=>[k,m.t]),['grands','Grands évènements']].filter(x=>x[0]!==a&&voitT(x[0]));return L.length?`<h2>Voir une autre ambiance</h2><div class="chips">${L.map(x=>`<button data-a="go" data-v="${x[0]}">${x[1]}</button>`).join('')}</div>`:''};
 /* guirlande : deux festons de tissu, chaque fanion pend selon la pente de la corde */
 const V={
 accueil(){
- const f=[...D.fetes].reverse();
+ const f=[...D.fetes].reverse(),nT=TUIA.length-lisT().length;
  const porte=(a,t,o)=>`<button class="p-${a}" data-a="go" data-v="${a}"><span><b>${t}</b>${o}</span></button>`;
  const rond=`<section class="rond${f.length?' bref':''}">${RUBAN}<h1 tabindex="-1">À chacun sa fête</h1><p>Pour qui prépares-tu la fête ?</p><p class="libre">Quelques réponses, et ta fête prend forme. C’est gratuit !</p></section>`,pc=grandE.matches;
  return top('Coach des fêtes')+onglets('accueil')+`<main class="w">${pc?'':rond}${corb?`<section class="encours" role="status"><h2>Fête supprimée</h2><p>${esc(titre(corb.p))} a quitté ta liste.${corb.p.rap?.n||corb.p.rap?.g?' Pense à retirer aussi ses rappels de ton agenda.':''} Tu peux encore changer d’avis avant de quitter cette page.</p><button data-a="rendre" id="rendre">Annuler la suppression</button></section>`:''}${reprise()}${pc?rond:''}
- ${actuelle()}<div class="portes">${porte('enfants','Enfants','De 3 à 12 ans')}${Object.entries(MONDES).map(([a,m])=>porte(a,m.t,({ados:'De 13 à 17 ans',jeunes:'De 18 à 29 ans',adultes:'De 30 à 64 ans',seniors:'Dès 65 ans'})[a])).join('')}</div><button class="porteg" data-a="go" data-v="grands"><span><b>Grands évènements</b>Mariage, baptême, Noël… ou le tien, à nommer</span></button>
+ ${actuelle()}<div class="portes" data-n="${nT}">${TUIA.filter(x=>x[0]!=='grands'&&voitT(x[0])).map(x=>porte(...x)).join('')}</div>${voitT('grands')?`<button class="porteg" data-n="${nT}" data-a="go" data-v="grands"><span><b>Grands évènements</b>Mariage, baptême, Noël… ou le tien, à nommer</span></button>`:''}${LIENT()}
  ${pc?ligneF(''):''}<div class="insts">${INSTAL()}${BPC()}</div><p style="text-align:center;margin:14px 0 0"><button class="lien" data-a="go" data-v="sauvegarde">Sauvegarder ou reprendre mes fêtes</button><br><button class="lien" data-a="rrecv" id="rrecv">Recevoir une fête</button></p></main>`},
 enfants(){
  return top('Enfants')+onglets()+`<main class="w monde"><h1 tabindex="-1">Une belle fête, pas à pas</h1><p style="font-size:1.15em">Tu apportes le cœur, le coach apporte la méthode. La réussite, c’est la tienne.</p><div class="scene">${RUBAN}</div><div class="row"><button class="go" data-a="new">Préparer une fête</button></div>
@@ -2652,7 +2671,7 @@ question(){
  const s=D.step,l=quest(s),q=l[s.i],v=s.v[q.k],tx=x=>typeof x==='function'?x(s.v):x;let c='';
  if(q.f==='ch')c=`<div class="choix">${q.o.map(o=>`<button data-a="pick" data-v="${o[0]}" aria-pressed="${v===o[0]}">${q.k==='lieu'?LI[o[0]]:''}<span>${o[1]}${o[2]?`<span>${o[2]}</span>`:''}</span></button>`).join('')}</div>`;
  else if(q.f==='fier')c=`<div class="choix">${Object.entries(FIER).map(([k,x])=>`<button data-a="fier" data-v="${k}" id="fi-${k}" aria-pressed="${(v||[]).includes(k)}">${k==='star'?rayon(P()):x[0]}</button>`).join('')}</div>`;
- else if(q.f==='age')c=TRANCHES.filter(t=>t[0]<18&&t[0]>=13===(s.q==='ados')).map((t,i)=>`<section class="tr k${[1,4,5][i]}"><h2>${t[2]}, ${t[0]} à ${t[1]} ans</h2><p>${t[3]}</p><div class="ballons">${Array.from({length:t[1]-t[0]+1},(_,i)=>t[0]+i).map(n=>`<button data-a="age" data-v="${n}" aria-pressed="${v===n}" aria-label="${n} ans">${n}</button>`).join('')}</div></section>`).join('')+'<p class="sm mut">Repères proposés par le coach, avec toujours deux adultes au moins. '+(s.q==='ados'?'':'De 13 à 17 ans, choisis Ados à l’accueil.')+'</p>';
+ else if(q.f==='age')c=TRANCHES.filter(t=>t[0]<18&&t[0]>=13===(s.q==='ados')).map((t,i)=>`<section class="tr k${[1,4,5][i]}"><h2>${t[2]}, ${t[0]} à ${t[1]} ans</h2><p>${t[3]}</p><div class="ballons">${Array.from({length:t[1]-t[0]+1},(_,i)=>t[0]+i).map(n=>`<button data-a="age" data-v="${n}" aria-pressed="${v===n}" aria-label="${n} ans">${n}</button>`).join('')}</div></section>`).join('')+'<p class="sm mut">Repères proposés par le coach, avec toujours deux adultes au moins. '+(s.q==='ados'?'':voitT('ados')?'De 13 à 17 ans, choisis Ados à l’accueil.':'De 13 à 17 ans, remets la tuile Ados : « Personnaliser l’accueil ».')+'</p>';
  else if(q.f==='jeux')c=(P().jeux.length?'':'<p>Aucun jeu n’était prévu : passe à la suite.</p>')+P().jeux.map(k=>`<h3 style="margin-top:20px">${esc(jeu(P(),k)[0])}</h3><div class="choix" style="margin:8px 0;grid-template-columns:1fr 1fr">${[['oui','A plu'],['non','N’a pas pris']].map(o=>`<button data-a="jeu" data-k="${k}" data-v="${o[0]}" aria-pressed="${v?.[k]===o[0]}">${o[1]}</button>`).join('')}</div>`).join('');
  else if(q.f==='gens')c=GENS(s);
  else if(q.f==='aler')c=ALER(s);
@@ -2862,6 +2881,13 @@ V.rubriques=()=>{const p=P(),L=RUBL(p),n=L.filter(x=>masq(p,x[0])).length;
  <ul class="rbl">${L.map(([k,,,t,s])=>{const o=!masq(p,k);return`<li class="${o?'':'off'}"><div class="ch"><input type="checkbox" id="mq-${k}" data-c="mq" data-v="${k}" ${o?'checked':''}><label for="mq-${k}"><b>${t}</b><span class="sm mut">${o?s:'Masquée'}</span></label></div>${mqc===k?`<div class="rbc" role="group" aria-label="Masquer ${t} ?"><p id="mqt" tabindex="-1"><b>Avant de masquer</b></p>${GARDEM(p,k).map(x=>`<p>${x}</p>`).join('')}<div class="row"><button class="go" data-a="mqok" data-v="${k}">Masquer</button><button data-a="mqnon" data-v="${k}">Garder</button></div></div>`:''}</li>`}).join('')}</ul>
  <div class="row" id="rbb"><button class="go" data-a="go" data-v="plan">Voir mon plan</button>${n?'<button data-a="mqtout" id="mqtout">Tout remettre</button>':''}</div>
  <p class="sm mut" id="rbt"><b>Toujours là :</b> étapes, exigences personnelles, invités et leurs allergies, jour J, imprévus, numéros d’urgence et bilan.</p>`)};
+V.tuiles=()=>{const M=lisT(),nf=k=>D.fetes.filter(f=>mnd(f)===k).length;
+ return top('Coach des fêtes')+onglets()+`<main class="w"><h1 tabindex="-1">Choisis tes tuiles</h1><p>Garde à l’accueil les fêtes qui te concernent, décoche les autres. Tu les retrouves ici quand tu veux.</p>
+ <ul class="rbl">${TUIA.map(([k,t,s])=>{const o=!M.includes(k),n=nf(k);return`<li class="${o?'':'off'}"><div class="ch"><input type="checkbox" id="ta-${k}" data-c="ta" data-v="${k}" ${o?'checked':''}><label for="ta-${k}"><b>${t}</b><span class="sm mut">${o?s:n?`Masquée. ${n>1?`Tes ${n} fêtes restent`:'Ta fête reste'} dans « Mes fêtes »`:'Masquée'}</span></label></div></li>`}).join('')}</ul>
+ <div class="row" id="rbb"><button class="go" data-a="go" data-v="accueil">Voir l’accueil</button>${M.length?'<button data-a="tatout" id="tatout">Tout remettre</button>':''}</div>
+ <p class="sm mut" id="rbt">Ce choix reste sur cet appareil. Au moins une tuile demeure à l’accueil, et tes fêtes déjà créées ne changent pas.</p></main>`};
+const chTui=(t,k)=>{const M=lisT();if(!t.checked&&M.length>=TUIA.length-1){t.checked=true;return toast('Garde au moins une tuile : coches-en une autre avant de masquer celle-ci.')}poseT(t.checked?M.filter(x=>x!==k):[...M,k]);draw(1)};
+const actTui={tatout(){poseT([]);draw(1);$('h1')?.focus({preventScroll:true});toast('Toutes les tuiles sont de retour à l’accueil.')}};
 V.etapes=()=>{const p=P(),T=tachesV(p),AC=taches(p).filter(t=>aCote(p,t)&&!aRange(p,t)),RG=taches(p).filter(t=>aRange(p,t)),nx=prochaine(p,T),j=jourP(p);
  const quand=t=>{const d=diff(today(),t.due);return d<0?`<time class="late">${passable(t.id)?'Facultatif : fais-le si le cœur t’en dit':'À faire en priorité'}</time>`:d===0?'<time class="late">Aujourd’hui</time>':`<time>Avant le ${fr(t.due)}${mar(p)&&t.due.slice(0,4)!==today().slice(0,4)?' '+t.due.slice(0,4):''}</time>`};
  const det=t=>t.c!=='__jeux'?`<p>${esc(t.c)}</p>`:p.jeux.map(k=>`<h3>${esc(jeu(p,k)[0])}</h3><p>${esc(jeu(p,k)[4])}</p>${fiche(p,k)}`).join('')+'<button data-a="go" data-v="jeux">Changer les jeux</button>';
@@ -3090,7 +3116,7 @@ let apv='';
 const APIC={"Imaginer": "M12 3.5l1.9 5.6 5.6 1.9-5.6 1.9L12 18.5l-1.9-5.6L4.500 11l5.600-1.900zM19 16.500v4M17 18.500h4", "Préparer": "M4 6.500l1.500 1.500L8.500 5M4 12.500l1.500 1.500 3-3M4 18.500l1.500 1.500 3-3M12 6.500h8M12 12.500h8M12 18.500h8", "Vivre": "M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8zM12 3v2M12 19v2M3 12h2M19 12h2M5.6 5.6l1.400 1.400M17 17l1.400 1.400M5.600 18.400l1.400-1.400M17 7l1.400-1.400", "Garder": "M12 20s-7.500-4.600-7.500-10.200A4.200 4.200 0 0 1 12 7.300a4.200 4.200 0 0 1 7.500 2.500C19.500 15.400 12 20 12 20z"};
 const APCARTES=[['Imaginer','Quelques questions, un plan.','Des 3 ans d’un enfant au mariage des grands, le coach bâtit un plan d’après tes réponses.'],['Préparer','Chaque chose en son temps.','Invités, budget, menus, courses : tu avances étape par étape, et tout se modifie.'],['Vivre','Le jour J, l’esprit libre.','Le déroulé égrène les moments clés, et une page t’aide à retourner les imprévus.'],['Garder','Tes fêtes restent chez toi.','Elles demeurent sur cet appareil. Sauvegarder, effacer : tu gardes la main.']];
 /* version : l'appli installable remplace VINFO et chercheMaj (maj.js) */
-const VINFO={n:'Version 70',d:'du 26 décembre 2026'};
+const VINFO={n:'Version 71',d:'du 26 décembre 2026'};
 let majE='',majN=null;
 const MAJT={'':['','Vérifier la mise à jour'],cherche:['Je regarde…','Un instant…'],ajour:['C’est la dernière version.','Vérifier de nouveau'],neuve:['Une version plus récente t’attend. Tes fêtes restent en place.','Mettre à jour'],hors:['Pas de connexion pour l’instant. L’appli marche quand même : réessaie plus tard.','Réessayer'],err:['La vérification n’a pas abouti. Réessaie dans un moment.','Réessayer']};
 const peintMaj=()=>{const b=$('#majv');if(!b)return;const[t,l]=MAJT[majE];$('#majt').textContent=majE==='neuve'&&majN?`La version ${majN} t’attend. Tes fêtes restent en place.`:t;b.textContent=l;b.classList.toggle('neuf',majE==='neuve');b.setAttribute('aria-disabled',majE==='cherche')};
@@ -3707,7 +3733,7 @@ const PLACES={
  fetes:['h1,h1+p,.encours','.mfg-p'],
  accueil:['.rond','.mfl,.encours,.carte,.env,h2,#fplus,.lien,p'],
  plan:['.heros','.tuiles,p'],
- rubriques:['h1,h1+p','#rbt,.guide'],
+ rubriques:['h1,h1+p','#rbt,.guide'],tuiles:['h1,h1+p','#rbt'],
  etapes:['h1','#point,#loi,#tranche,.guide'],
  jeux:['h1,h1+p,#agj','.tete2,.cat,.cat~p'],
  menus:['h1,#mnt,#verif,.niv,#nivt','.guide'],
@@ -3748,7 +3774,7 @@ const VOLET=()=>{const p=P(),b=(v,t,ic,c='')=>`<button ${c?`class="${c}" `:''}da
  let l='';if(p){const d=document.createElement('div');d.innerHTML=TUILES(p);l=[...d.querySelectorAll('button')].filter(x=>!['relais','partager'].includes(x.dataset.v)).map(x=>b(x.dataset.v,NOMV(x.dataset.v,p),'','sous')).join('');l=`<div class="vsous${vpliE?' pli':''}" id="vsous">${l}</div>`}
  const j=p?jourP(p):0;
  const GF=()=>{const G=`${b('plan','Plan',ic('plan'))}${b('invites','Invités',ic('invites'))}${b('jour-j','Jour J',ic('jour-j'))}${b('bilan','Bilan',ic('bilan'))}<button class="vtit" data-a="vpli" aria-expanded="${!vpliE}" aria-controls="vsous"><span>Dans ton plan</span><i aria-hidden="true"></i></button>${l}`,sur=G.includes('aria-current'),k=j<0?'p':'a',o=vfetE[k]?vfetE[k]==='ouvert':sur||j>=0&&D.fetes.length<2;return`<button class="vfete" data-a="vfet" data-v="${k}" aria-expanded="${o}" aria-controls="vgr" title="${esc(titre(p))}">${D.fetes.length>1?VDATE(p):''}<span class="vfn"><b>${esc(titre(p))}</b><span>${VJ(p)}</span></span><i aria-hidden="true"></i></button><div class="vgr${o?'':' pli'}" id="vgr">${G}</div>`};
- return`<aside class="volet"><button class="vlogo" data-a="go" data-v="accueil">${LOGO.replaceAll('glg','glv').replaceAll('nlg','nlv')}<span>Coach des fêtes</span></button><nav aria-label="Navigation">${b('accueil','Accueil',ic('accueil'))}${D.fetes.length?b('fetes','Mes fêtes',icF):''}${p?VFETES(p,GF):`<p class="vfete"><b>Pour qui ?</b></p>${['enfants','ados','jeunes','adultes','seniors','grands'].map(v=>b(v,NOMV(v),'','sous')).join('')}`}</nav><div class="vbas">${surWin()?`<button class="vcoupl" data-a="pcwin"><span>${NOMPC()}</span></button>`:''}<div id="vmaj"></div></div>${RUBAN}</aside>`};
+ return`<aside class="volet"><button class="vlogo" data-a="go" data-v="accueil">${LOGO.replaceAll('glg','glv').replaceAll('nlg','nlv')}<span>Coach des fêtes</span></button><nav aria-label="Navigation">${b('accueil','Accueil',ic('accueil'))}${D.fetes.length?b('fetes','Mes fêtes',icF):''}${p?VFETES(p,GF):`<p class="vfete"><b>Pour qui ?</b></p>${['enfants','ados','jeunes','adultes','seniors','grands'].filter(voitT).map(v=>b(v,NOMV(v),'','sous')).join('')}`}</nav><div class="vbas">${surWin()?`<button class="vcoupl" data-a="pcwin"><span>${NOMPC()}</span></button>`:''}<div id="vmaj"></div></div>${RUBAN}</aside>`};
 /* bas de page d'ordinateur : mêmes liens partout ; l'accueil garde sa phrase et son numéro de version */
 const basPC=()=>{if(!grandE.matches)return;let f=$('#app footer');if(!f){f=document.createElement('footer');f.innerHTML='<div class="w"></div>';$('#app').append(f)}f.classList.add('pbas');const w=f.querySelector('.w');w.querySelectorAll('.lien').forEach(x=>x.remove());const n=document.createElement('nav');n.setAttribute('aria-label','Bas de page');n.innerHTML=[['sauvegarde','Sauvegarder mes fêtes'],['relais','Autre appareil'],['sources','Sources et limites'],['apropos','À propos']].map(x=>`<button class="lien" data-a="go" data-v="${x[0]}"${vue===x[0]?' aria-current="page"':''}>${x[1]}</button>`).join('');w.prepend(n)};
 /* mise à jour qui attend : au bas du volet sur ordinateur, en bandeau ailleurs */
@@ -3756,7 +3782,7 @@ const peintAnn=neuf=>{const v=$('#vmaj');if(!grandE.matches){if(majLa)majBan();r
 const bureau=()=>{const h=document.documentElement;h.dataset.vue=vue;const on=grandE.matches;h.classList.toggle('bur',on);h.classList.toggle('hote',!surWin()||hoteP());if(!on)return;$('#app').insertAdjacentHTML('afterbegin',rends(VOLET(),ici18()));const m=$('main');{const n=$('.volet nav'),t=$('.volet .vgrs .vfete[aria-expanded=true]'),g=$('#vgr');if(t&&g.getBoundingClientRect().bottom>n.getBoundingClientRect().bottom)n.scrollTop+=t.getBoundingClientRect().top-n.getBoundingClientRect().top-4}$('.volet .sous[aria-current]')?.scrollIntoView({block:'nearest'});if(!m)return;
  if(vue==='accueil'){const g=$('.porteg'),q=$('.portes');if(g&&q)q.append(g)}
  const R=m.matches('.monde')?null:PLACES[vue]===undefined?['h1,.titre','.guide']:PLACES[vue];if(!R)return;const est=(e,s)=>s&&e.matches(s),H=[],G=[],Z=[];
- const L=[...m.children],seul=!m.querySelector('.encours,.carte'),ph=vue==='accueil'?L.filter(e=>e.matches('.portes')):null;
+ const L=[...m.children],seul=!m.querySelector('.encours,.carte'),ph=vue==='accueil'?L.filter(e=>e.matches('.portes,.perst')):null;
  for(const e of L)(e.matches('.fil,.masqn')||est(e,R[0])?H:ph?(ph.includes(e)?G:Z):est(e,R[1])?Z:G).push(e);
  if(ph&&seul)G.push(...Z.splice(0));if(G.length===1&&G[0].matches('details'))G[0].open=true;const k=document.createElement('div');k.className='gr';const mk=(c,l)=>{const d=document.createElement('div');d.className=c;d.append(...l);return d};if(G.length)k.append(mk('colg',G));if(Z.length)k.append(mk('cold',Z));if(!Z.length||!G.length)k.classList.add('seul');m.append(...H,k)};
 grandE.addEventListener('change',()=>draw(1));
@@ -3769,7 +3795,7 @@ function draw(keep){
  if(!keep)sup=null;
  if(need(vue)&&!P())vue='accueil';if(vue==='envoi'&&!P().inv[envoi?.k]){envoi=null;vue='invites';history.replaceState(null,'','#invites')}if(vue==='question'&&!D.step)vue='accueil';
  const open=keep?[...document.querySelectorAll('details[open]')].map(d=>d.id):[],vus=keep?[...document.querySelectorAll('details[id]')].map(d=>d.id):[],y=scrollY,fid=keep&&document.activeElement?.id;
- document.documentElement.dataset.amb=mondeDe(vue)||(vue==='accueil'||vue==='sources'||vue==='apropos'||vue==='sauvegarde'||vue==='relais'||vue==='fetes'?'commun':ici18());
+ document.documentElement.dataset.amb=mondeDe(vue)||(vue==='accueil'||vue==='sources'||vue==='apropos'||vue==='sauvegarde'||vue==='relais'||vue==='fetes'||vue==='tuiles'?'commun':ici18());
  const plie=keep&&$('#prem:not([open])');save();const M_=ici18();prot=M_!=='enfants';let ht;try{ht=V[vue]()+(vue==='question'||mondeDe(vue)?'':pied())}finally{prot=false}prot=M_!=='enfants';ht=ht.replace(/<main[^>]*>/,x=>x+fil()+NOTEM_(P()));if(need(vue)&&P()){const g=guide(),z=ht.lastIndexOf('</main>');ht=ht.slice(0,z)+g+ht.slice(z)}prot=false;$('#app').innerHTML=rends(ht,M_);apresF();bureau();basPC();peintAnn();if(!keep)$('main')?.classList.add('neuf');if(plie&&$('#prem'))$('#prem').open=false;
  if(keep){document.querySelectorAll('details[id]').forEach(d=>d.open=(vus.includes(d.id)?open.includes(d.id):d.open)||(d.id==='budg'&&(depasse(P())||!!P().rc)));scrollTo(0,y);if(fid)document.getElementById(fid)?.focus({preventScroll:true})}
  if((vue==='souvenir'||vue==='bilan')&&P()?.bilan)peindre();if(vue==='souvenir')photosSv();if(vue==='album')grille();if(vue==='partager')majPart();
@@ -3777,7 +3803,7 @@ function draw(keep){
 }
 /* chaque écran retrouve sa position et ses rubriques ouvertes quand on y revient par la barre */
 const etats={};
-const NOMV=(v,p)=>({plan:'Plan',invites:'Invités','jour-j':'Jour J',bilan:'Bilan',jeux:p&&grand(p)?'Activités':'Jeux',imprevu:'Imprévu',album:'Album',souvenir:'Carte souvenir',etapes:'Étapes',exigences:'Exigences',budget:'Budget',prestas:'Prestataires',materiel:'Matériel',rappels:'Rappels',tenue:'Touche de fête',reprises:'Repris du bilan',rubriques:'Personnaliser',repas:p&&mar(p)?'Repas':'Besoins',menus:'Menus',composer:'Mon menu',tables:'Plan de table',menu:'Le menu',courses:'Courses',messages:'Messages',importer:'Importer',envoi:'Envoi',partager:'Partager',direct:'En direct',sauvegarde:'Sauvegarde',sources:'Sources',apropos:'À propos',relais:'Autre appareil',grands:'Grands évènements',enfants:'Enfants',ados:'Ados',jeunes:'Jeunes adultes',adultes:'Adultes',seniors:'Seniors',accueil:'Accueil',fetes:'Mes fêtes',question:'Questions'})[v]||'Accueil';
+const NOMV=(v,p)=>({plan:'Plan',invites:'Invités','jour-j':'Jour J',bilan:'Bilan',jeux:p&&grand(p)?'Activités':'Jeux',imprevu:'Imprévu',album:'Album',souvenir:'Carte souvenir',etapes:'Étapes',exigences:'Exigences',budget:'Budget',prestas:'Prestataires',materiel:'Matériel',rappels:'Rappels',tenue:'Touche de fête',reprises:'Repris du bilan',rubriques:'Personnaliser',repas:p&&mar(p)?'Repas':'Besoins',menus:'Menus',composer:'Mon menu',tables:'Plan de table',menu:'Le menu',courses:'Courses',messages:'Messages',importer:'Importer',envoi:'Envoi',partager:'Partager',direct:'En direct',sauvegarde:'Sauvegarde',sources:'Sources',apropos:'À propos',relais:'Autre appareil',grands:'Grands évènements',enfants:'Enfants',ados:'Ados',jeunes:'Jeunes adultes',adultes:'Adultes',seniors:'Seniors',accueil:'Accueil',fetes:'Mes fêtes',tuiles:'Personnaliser',question:'Questions'})[v]||'Accueil';
 const PARENT={get repas(){return P()&&!mar(P())?'menus':'plan'},menus:'plan',composer:'menus',tables:'plan',menu:'menus',courses:'plan',etapes:'plan',exigences:'plan',budget:'plan',prestas:'plan',materiel:'plan',rappels:'plan',tenue:'plan',reprises:'plan',rubriques:'plan',messages:'invites',importer:'invites',envoi:'invites',partager:'plan',direct:'jour-j',jeux:'plan',imprevu:'jour-j',album:'jour-j',souvenir:'bilan'};
 let avant='accueil';
 /* où suis-je : chaque maillon ramène à l’endroit qu’il nomme */
@@ -3809,7 +3835,7 @@ function suivant(){
  const s=D.step,l=quest(s),q=l[s.i],c=$('#champ');if(q.f==='gens')gensAj();if(q.f==='aler'&&alAj()<0)return;if(q.k==='budget'&&c){if(+c.value!==s.v.budget)s.v.bi='';delete s.nsp}
  if(c){const v=c.value.trim(),er=m=>{$('#err').textContent=m;c.focus()};
   if(!v&&!q.opt)return er('Il manque une réponse.');
-  if(q.f==='num'&&v){const n=Number(v),w=mondeQ(s,q),mi=w?18:q.min,ma=w?120:q.max;if(!Number.isInteger(n)||n<mi||n>ma)return er(w&&n<18?'Avant 18 ans, choisis Enfants ou Ados depuis l’accueil.':`Indique un nombre entier entre ${mi} et ${ma}.`);s.v[q.k]=n;
+  if(q.f==='num'&&v){const n=Number(v),w=mondeQ(s,q),mi=w?18:q.min,ma=w?120:q.max;if(!Number.isInteger(n)||n<mi||n>ma)return er(w&&n<18?voitT('enfants')&&voitT('ados')?'Avant 18 ans, choisis Enfants ou Ados depuis l’accueil.':'Avant 18 ans, choisis Enfants ou Ados depuis l’accueil, où « Personnaliser » remet les tuiles masquées.':`Indique un nombre entier entre ${mi} et ${ma}.`);s.v[q.k]=n;
    if(w&&!s.edit&&monde18(n)!==s.q){s.q=monde18(n);if(s.v.gens&&!s.v.gens.l.length)delete s.v.gens;s.i=quest(s).findIndex(x=>x.k==='age')+1;draw();return toast({jeunes:'Te voici chez les 18 à 29 ans, avec tes réponses.',adultes:'Te voici chez les 30 à 64 ans, avec tes réponses.',seniors:'Te voici chez les seniors, avec tes réponses.'}[s.q])}}
   else if(q.f==='date'&&v<today())return er('Cette date est déjà passée.');
   else s.v[q.k]=v}
@@ -3871,7 +3897,7 @@ const A={
  rapoff(){delete P().rap;draw(1);toast('Rappels désactivés dans l’appli.')},
  ...actRap,...actPre,...actF,
  crs(v){const p=P(),l=p.crs||[],o=l.includes(v);p.crs=o?l.filter(k=>k!==v):[...l,v];if(!p.crs.length)delete p.menu;draw(1);toast(o?'Retiré de ta liste de courses.':'Ajouté à ta liste de courses.')},
- ...actT,...actRub,...actC,...act52,...actI,...actEx,...actMaj,...actNote,versapp(){const l=D.fetes.filter(f=>!f.ex),p=l.find(f=>f.id===D.cur)||l.at(-1);go('relais');relV='envoyer';relF=p?.id||null;draw(1)},...actR,...actP,...actPL,
+ ...actT,...actTui,...actRub,...actC,...act52,...actI,...actEx,...actMaj,...actNote,versapp(){const l=D.fetes.filter(f=>!f.ex),p=l.find(f=>f.id===D.cur)||l.at(-1);go('relais');relV='envoyer';relF=p?.id||null;draw(1)},...actR,...actP,...actPL,
  apvol(v){apv=['merci','droits'].includes(v)?v:'';draw(1);$('#apv-'+(apv||'p'))?.focus()},qr(k){VOIRQR(k)},
  autres(){const p=P();p.tour=(p.tour||0)+1;draw(1);toast('Trois nouveaux menus.')},
  niv(v){const p=P();p.niv=+v;draw(1)},
@@ -3916,6 +3942,7 @@ $('#fcopie').addEventListener('change',e=>{const f=e.target.files[0];e.target.va
 document.addEventListener('submit',e=>{e.preventDefault();if(e.target.id==='qf')suivant();if(e.target.id==='qa'){if(alAj()>0){draw(1);$('#an').focus()}return}if(e.target.id==='qg'){if(gensAj())draw(1);$('#gn').focus()}if(e.target.id==='addj'){const n=$('#jn').value.trim(),p=P();if(!n)return $('#jn').focus();const id='x'+Date.now(),plein=p.jeux.length>=6;(p.perso||=[]).push({id,t:n,c:$('#jc').value.trim(),m:$('#jm').value.trim()});if(!plein)p.jeux.push(id);p.nj=p.jeux.length;draw(1);$('#jn').focus();toast(plein?'Idée gardée. Décoche un jeu pour l’inclure.':'Ajouté à ton programme.')}if(e.target.id==='addl'){const t=$('#lst').value;if(!t.trim())return $('#lst').focus();chargeI([{t:'',L:tableauI(t)}],'');draw();scrollTo(0,0);$('h1')?.focus({preventScroll:true})}if(e.target.id==='addf'){const n=$('#qui').value.trim();if(n){const g=$('#quia').value,p=P();p.agd=g;p.inv.push({n,r:'att',al:'',...(g?{ag:g}:{})});$('#qui').value='';draw(1);$('#qui').focus()}}});
 document.addEventListener('change',e=>{const t=e.target,p=P(),v=t.dataset.v;switch(t.dataset.c){
  case'jeu':if(t.checked&&p.jeux.length>=6){t.checked=false;return toast('Six jeux, c’est déjà beaucoup : décoche-en un d’abord.')}delete p.rc;if(t.checked&&estPro(v))p.jeux=p.jeux.filter(k=>!estPro(k));p.jeux=t.checked?[...p.jeux,v]:p.jeux.filter(k=>k!==v);if(t.checked&&estPro(v))setTimeout(toast,0,p.jeux.length>1?'Option ajoutée. Tes jeux restent au programme.':'Option ajoutée.');if(t.checked)p.ban=(p.ban||[]).filter(k=>k!==v);p.nj=p.jeux.length;return draw(1);
+ case'ta':return chTui(t,v);
  case'mq':return chRub(t,p,v);
  case'pre':{const x=(p.pre||={})[v]||={};x[t.dataset.k]=t.value;return draw(1)}
  case'pfr':planP(p,v,t.value);return draw(1);
