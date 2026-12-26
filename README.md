@@ -25,7 +25,7 @@ Page Invités, « Importer une liste » : tableau Excel (.xlsx), fichier CSV ou 
 
 ## Données
 
-Fêtes, invités et photos restent dans le navigateur de l'appareil. Rien n'est envoyé à un serveur de l'application, et aucun outil de mesure d'audience n'est installé. L'hébergeur, GitHub, reçoit comme tout site les informations de connexion. Effacer les données du navigateur efface les fêtes. La page « Sauvegarder mes fêtes » en garde une copie dans un fichier, sans les photos, et la reprend sur un autre appareil.
+Fêtes, invités et photos restent dans le navigateur de l'appareil. Rien d'une fête n'est envoyé à un serveur, et aucun outil ne mesure l'audience. Une note en étoiles, facultative, ne part que sur « Envoyer ma note » : le nombre d'étoiles rejoint un total chez GoatCounter (odomino.goatcounter.com), qui reçoit aussi, comme tout site, l'adresse IP et le nom du navigateur, et déclare ne pas conserver l'adresse IP (https://www.goatcounter.com/help/privacy). L'hébergeur, GitHub, reçoit comme tout site les informations de connexion. Effacer les données du navigateur efface les fêtes. La page « Sauvegarder mes fêtes » en garde une copie dans un fichier, sans les photos, et la reprend sur un autre appareil.
 
 ## Mettre en ligne avec GitHub Pages
 
